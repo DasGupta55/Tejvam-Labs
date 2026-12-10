@@ -11,12 +11,18 @@ Tejvam Labs is a REAL registered company. Partha registered it and has the certi
 
 ## The team
 
-- **Partha = the boss.** He only takes decisions. He checks if the work is done. Nobody else decides.
-- **Muse = the manager.** Muse writes the tasks, checks finished work, and reports to Partha.
-- **Codex = builder.** Uses Partha's student credits. Be careful with credits — do not waste them.
-- **OpenCode = builder.** Uses free or cheap models.
-- **Antigravity = builder + live-site checker.** Strongest model. Reviews whether the work is truly done. Checks the real site in the browser.
-- **Marketing agent = Muse (the manager).** Muse makes a short video for each product and uploads it. Muse has the video tools (screen recording, demo videos). Antigravity reviews the live site visuals.
+Partha is the boss. He only takes decisions. He checks if the work is done. Nobody else decides.
+
+The company needs 4 agent employees:
+
+1. Muse — manager (plans, assigns, checks work), sales agent (finds customers, drafts the emails), marketing agent (makes product videos).
+2. Codex — builder (writes code, uses Partha's student credits carefully).
+3. OpenCode — builder (free/cheap models).
+4. Antigravity — builder + final reviewer (strongest model, checks whether work is truly done).
+
+No salaries — these are tools Partha already has, not people to pay monthly.
+
+Later, when products start selling, the team may add one more employee — a support agent to answer customer questions.
 
 ## Marketing
 
