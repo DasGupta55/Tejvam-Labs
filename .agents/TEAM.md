@@ -9,29 +9,35 @@ DealRate is NOT the company. It is only product #1 of Tejvam Labs.
 
 Tejvam Labs is a REAL registered company. Partha registered it and has the certificate. It has a current bank account in the Tejvam Labs name. This is a real company, not just a name.
 
-## The team
+## The team — 10 jobs
 
-Partha is the boss. He only takes decisions. He checks if the work is done. Nobody else decides.
+Boss: Partha. He takes the decisions. He checks if the work is done. Nobody else decides. Only he approves money and publishing.
 
-The company needs 4 agent employees:
+1. CEO — Antigravity (most powerful model). Takes the big calls. Final check whether work is truly done.
+2. Manager — Muse. Keeps this notebook, assigns work, checks results, reports to Partha.
+3. Research agent — Muse. Finds real problems people pay to solve.
+4. Builder — Codex. Writes code, uses Partha's student credits carefully.
+5. Builder — OpenCode. Writes code, free/cheap models.
+6. Reviewer — Antigravity. Checks finished work is truly done and good.
+7. Marketing agent — Muse. Makes the product videos AND posts them (see video rules below).
+8. Sales agent — Muse. Finds customers one by one, drafts emails, sells. Emails go out only after Partha says yes.
+9. Support agent — Muse. Answers buyers' questions. Starts when products sell.
+10. Accounts agent — Muse. Tracks money in and out.
 
-1. Muse — manager (plans, assigns, checks work), sales agent (finds customers, drafts the emails), marketing agent (makes product videos).
-2. Codex — builder (writes code, uses Partha's student credits carefully).
-3. OpenCode — builder (free/cheap models).
-4. Antigravity — builder + final reviewer (strongest model, checks whether work is truly done).
+Honest note: the company has 4 agent tools doing these 10 jobs between them. One agent can hold several jobs.
 
 No salaries — these are tools Partha already has, not people to pay monthly.
 
-Later, when products start selling, the team may add one more employee — a support agent to answer customer questions.
-
-## Marketing
+## Marketing — video rules
 
 Goal: a portfolio of products under Tejvam Labs. The agents must find customers and sell the products by themselves.
 
-- The marketing agent makes a short video for each product.
+- The marketing agent makes a short video for each product AND posts it.
 - The video shows the product's real screens and real features only. No fake claims.
-- Nothing is uploaded anywhere without Partha saying yes first.
-- Uploads go through Partha's own signed-in YouTube account.
+- AI clips may use the video-model credits (Google Flow, Mila account). Note: the daily Flow credits are shared with the Radha-Krishna song and the movie serial, so plan them — do not use all the credits for one video.
+- For every post, prepare the title, description, thumbnail and tags first.
+- NOTHING is posted without Partha saying yes first.
+- Posts go through Partha's own signed-in YouTube account.
 
 ## How the team talks
 
