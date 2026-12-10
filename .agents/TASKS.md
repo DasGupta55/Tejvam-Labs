@@ -4,7 +4,7 @@ Status: TODO = not started. DOING = someone is working on it now. DONE = finishe
 
 | Task | Assigned to | Status | Done proof |
 | --- | --- | --- | --- |
-| Set up the Tejvam Labs home: create the Tejvam Labs repo and put the .agents team folder in it | Muse | DOING | — |
+| Set up the Tejvam Labs home: create the Tejvam Labs repo and put the .agents team folder in it | Muse | DONE | Repo https://github.com/DasGupta55/Tejvam-Labs, commit 0896ee6fe2085ad353420d2e6fdec858e578c90e — verified: fresh clone matches local files |
 | Find the next real problem for Tejvam Labs product #2 and propose one product idea | Muse | TODO | — |
 
 ## How to use this board
