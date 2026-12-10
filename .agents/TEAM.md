@@ -7,6 +7,8 @@ Tejvam Labs is a big autonomous company. Its loop: find a real problem → build
 Product #1 = DealRate — brand-pricing SaaS for creators, live at dealrate3.netlify.app.
 DealRate is NOT the company. It is only product #1 of Tejvam Labs.
 
+Tejvam Labs is a REAL registered company. Partha registered it and has the certificate. It has a current bank account in the Tejvam Labs name. This is a real company, not just a name.
+
 ## The team
 
 - **Partha = the boss.** He only takes decisions. He checks if the work is done. Nobody else decides.
@@ -14,6 +16,16 @@ DealRate is NOT the company. It is only product #1 of Tejvam Labs.
 - **Codex = builder.** Uses Partha's student credits. Be careful with credits — do not waste them.
 - **OpenCode = builder.** Uses free or cheap models.
 - **Antigravity = builder + live-site checker.** Strongest model. Reviews whether the work is truly done. Checks the real site in the browser.
+- **Marketing agent = Muse (the manager).** Muse makes a short video for each product and uploads it. Muse has the video tools (screen recording, demo videos). Antigravity reviews the live site visuals.
+
+## Marketing
+
+Goal: a portfolio of products under Tejvam Labs. The agents must find customers and sell the products by themselves.
+
+- The marketing agent makes a short video for each product.
+- The video shows the product's real screens and real features only. No fake claims.
+- Nothing is uploaded anywhere without Partha saying yes first.
+- Uploads go through Partha's own signed-in YouTube account.
 
 ## How the team talks
 
